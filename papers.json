@@ -3,6 +3,12 @@
       "year": "2026",
       "children": [
         {
+          "title": "ShadowPay: Uncovering Transaction-Level Money Laundering in the Mobile Underground Economy",
+          "authors": "Yilin Li, Chaoshun Zuo, Qinsheng Hou, Pengcheng Ren, Xiaofeng Liu, Shanqing Guo, Jianliang Wu, Haixin Duan, Qingchuan Zhao",
+          "conference": "IEEE Transactions on Information Forensics and Security (TIFS), 2026 (Accepted)",
+          "group": 3
+        },
+        {
           "title": "\"Tap\" Without Tapping: A Tag Discovery Forgery Attack on Android NFC",
           "authors": "Yilin Li, Jianliang Wu, Chaoshun Zuo, Qingchuan Zhao, Xiaofeng Liu, Xiangpu Song, Chengyu Hu, Shanqing Guo",
           "conference": "USENIX Security 2026",
