@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Mapping to Bits: Eﬀiciently Detecting Type Confusion Errors.",
+    "authors": "Chengbin Pang, Yunlan Du, Bing Mao, Shanqing Guo",
+    "conference": "ACSAC 2018"
+  },
+  {
+    "title": "You Are Where You APP: An Assessment on Location Privacy of Social APPs",
+    "authors": "Fanghua Zhao, Linan Gao, Zeyu Wang, Bo Wang,Shanqing Guo,et al",
+    "conference": "ISSRE 2018"
+  },
+  {
+    "title": "DRLgencert: Deep Learning-based Automated Testing of Certificate Verification in SSL/TLS Implementations",
+    "authors": "Chao Chen, Wenrui Diao, Yingpei Zeng, Shanqing Guo and Chengyu Hu",
+    "conference": "ICSME 2018"
+  },
+  {
+    "title": "FragDroid: Automated User Interface Interaction with Activity and Fragment Analysis in Android Applications",
+    "authors": "Jia Chen,Ge Han,Shanqing Guo,et al",
+    "conference": "DSN 2018"
+  }
+]

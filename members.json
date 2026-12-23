@@ -28,7 +28,7 @@
 			"category": "Professor",
 			"image": "/member/guoshanqing.jpg",
 			"email": "guoshanqing@sdu.edu.cn",
-            "url": "https://faculty.sdu.edu.cn/guoshanqing/zh_CN/index.htm",
+			"url": "https://faculty.sdu.edu.cn/guoshanqing/zh_CN/index.htm",
 			"description": "",
 			"group": -1
 		},
@@ -39,98 +39,118 @@
 			"image": "/member/wangli.jpg",
 			"email": "li.wang@sdu.edu.cn",
 			"description": "王粒，博士后，2024年毕业于山东大学网络空间学院。主要研究方向为人工智能安全，对抗机器学习，深度伪造攻击与防御等，相关成果发表在USENIX Security， IEEE S&P，ACM TOPS等会议与期刊上。",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 3,
 			"name": "Ge Han",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/hange.jpg",
 			"email": "hangehg@126.com",
 			"description": "I am interested in the overlap of machine learning and security, which includes the security evaluation of machine learning systems, and the application of machine learning techniques in security related domains. Specifically, my recent researches concern on the robustness and privacy of machine learning systems and have applied deep learning technique to message hiding.",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 4,
 			"name": "Xiangtao Meng",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/mengxiangtao.jpg",
 			"email": "mengxiangtao@mail.sdu.edu.cn",
-            "url": "https://mxtsecure.github.io/mengxiangtao.github.io/",
+			"url": "https://mxtsecure.github.io/mengxiangtao.github.io/",
 			"description": "在读博士，研究方向为人工智能安全",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 5,
 			"name": "Yingkai Dong",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/dongyingkai.jpg",
 			"email": "",
 			"description": "",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 7,
 			"name": "Chuanchao Zang",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/zangchuanchao.jpg",
 			"email": "zcc1720716267@gmail.com",
 			"description": "Research areas: AI Security",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 8,
 			"name": "Xinyu Gao",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/gaoxinyu.jpg",
 			"email": "18835258627@163.com",
 			"description": "本科：华北电力大学（保定）计算机科学与技术  硕士：山东大学",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 9,
 			"name": "Wenyu Chen",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/chenwenyu.jpg",
 			"email": "202437054@mail.sdu.edu.cn",
 			"description": "Research areas: AI Security",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 10,
 			"name": "Tengxiao Yang",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/yangtengxiao.jpg",
 			"email": "ytx17860788669@163.com",
 			"description": "系统与网络空间安全方向，利用深度学习作漏洞检测相关工作。",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 15,
 			"name": "Kuiliang Lin",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/linkuiliang.jpg",
 			"email": "",
 			"description": "",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 55,
 			"name": "Qingdian Meng",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/mengqingdian.jpg",
 			"email": "202637507@mail.sdu.edu.cn",
 			"description": "Research areas: AI Security",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 56,
 			"name": "Kangzheng Lou",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/loukangzheng.jpg",
 			"email": "202637505@mail.sdu.edu.cn",
 			"description": "Research areas: AI Security",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 17,
@@ -139,201 +159,245 @@
 			"image": "/member/liuxiaofeng.jpg",
 			"email": "xiaofengliu@mail.sdu.edu.cn",
 			"description": "我的主要研究方向是协议安全及系统安全。",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 31,
 			"name": "Yu Wang",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/wangyu.jpg",
 			"email": "202337045@mail.sdu.edu.cn",
 			"description": "23级硕士，方向是形式化协议分析，擅长编程，对发现协议安全问题有浓厚的兴趣",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 34,
 			"name": "Qiuyu Zhong",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/zhongqiuyu.jpg",
 			"email": "1370929796@qq.com",
 			"description": "研二在读",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 40,
 			"name": "Honglin Wu",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/wuhonglin.jpg",
 			"email": "",
 			"description": "",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 41,
 			"name": "Jiayi Liao",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/liaojiayi.jpg",
 			"email": "",
 			"description": "",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 48,
 			"name": "Hao Li",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/lihao.jpg",
 			"email": "sdjylihao@163.com",
 			"description": "研究方向：去中心化网络及协议安全，网络测量与安全，AI安全，应用密码安全",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 23,
 			"name": "Cheng Liu",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/liucheng.jpg",
 			"email": "",
 			"description": "",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 59,
 			"name": "Gongguan Liu",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/liugongguan.jpg",
 			"email": "1817268838@qq.com",
 			"description": "",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 19,
 			"name": "Xiangpu Song",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/songxiangpu.jpg",
 			"email": "songxiangpu@mail.sdu.edu.cn",
 			"description": "areas of interest: protocol fuzzing",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 26,
 			"name": "Chengtian Hu",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/huchengtian.jpg",
 			"email": "202237086@mail.sdu.edu.cn",
 			"description": "研究方向:算法复杂性漏洞检测",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 29,
 			"name": "Hao Pan",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/panhao.jpg",
 			"email": "panhao410@mail.sdu.edu.cn",
 			"description": "研究方向：协议安全-网络安全",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 30,
 			"name": "Fengyan Lv",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/lvfengyan.jpg",
 			"email": "lv798726974@163.com",
 			"description": "1991年出生，河北邯郸人，主要研究方向为密码安全、协议安全和流量分析。",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 33,
 			"name": "Jingge Sun",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/sungjingge.jpg",
 			"email": "202316993@mail.sdu.edu.cn",
 			"description": "主要研究方向:API模糊测试",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 35,
 			"name": "Xingyu Bai",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/baixingyu.jpg",
 			"email": "2745362947@qq.com",
 			"description": "Research direction: Protocol security",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 37,
 			"name": "Rui Xin",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/xinxinrui.jpg",
 			"email": "konjac_xz_2020@outlook.com",
 			"description": "Currently engaged in research on IoT devices and fuzz testing.",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 58,
 			"name": "Wenhao Zhou",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/zhouwenhao.jpg",
 			"email": "3363998671@qq.com",
 			"description": "Research areas: Protocol Security",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 32,
 			"name": "Guangshuo Li",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/liguangshuo.jpg",
 			"email": "202321181@mail.sdu.edu.cn",
 			"description": "I am from Jining, Shandong. My research area is Hardware-Assisted Software Security.",
-			"group": 1
+			"group": 2
 		},
 		{
 			"id": 42,
 			"name": "Zijian Cao",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/caozijian.png",
 			"email": "",
 			"description": "",
-			"group": 1
+			"group": 2
 		},
 		{
 			"id": 36,
 			"name": "Yu Fu",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/fuyu.jpg",
 			"email": "fory@mail.sdu.edu.cn",
 			"description": "Research areas: Software Security",
-			"group": 1
+			"group": 2
 		},
 		{
 			"id": 38,
 			"name": "Chenyi Wang",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/wangchenyi.jpg",
 			"email": "wwwcy_ovo@126.com",
 			"description": "2024级硕士研究生，主要研究方向为硬件辅助软件安全",
-			"group": 1
+			"group": 2
 		},
 		{
 			"id": 60,
 			"name": "Baokai Hou",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/houbaokai.jpg",
 			"email": "202621172@mail.sdu.edu.cn",
 			"description": "",
-			"group": 1
+			"group": 2
 		},
 		{
 			"id": 57,
 			"name": "Zhiyuan Dong",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/dongzhiyuan.jpg",
 			"email": "1976506225@qq.com",
 			"description": "董志远,男,中共党员,网安专业,导师郭山清老师",
-			"group": 1
+			"group": 2
 		},
 		{
 			"id": 11,
 			"name": "Libo Chen",
-			"category": "Alumnit",
+			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/chenlibo.jpg",
 			"email": "",
 			"description": "",
@@ -343,6 +407,8 @@
 			"id": 12,
 			"name": "Pengcheng Ren",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/renpengcheng.jpg",
 			"email": "",
 			"description": "",
@@ -352,6 +418,8 @@
 			"id": 13,
 			"name": "Qinsheng Hou",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/houqinsheng.jpg",
 			"email": "",
 			"description": "",
@@ -361,16 +429,19 @@
 			"id": 14,
 			"name": "Song Lian",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/liansong.jpg",
 			"email": "",
 			"description": "",
 			"group": 0
 		},
-		
 		{
 			"id": 16,
 			"name": "Gaoyuan Liu",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/liugaoyuan.jpg",
 			"email": "",
 			"description": "",
@@ -380,6 +451,8 @@
 			"id": 18,
 			"name": "Yichen Liu",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/liuyichen.jpeg",
 			"email": "",
 			"description": "",
@@ -389,6 +462,8 @@
 			"id": 20,
 			"name": "Mingshuo Yang",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/yangmingshuo.jpg",
 			"email": "",
 			"description": "",
@@ -398,6 +473,8 @@
 			"id": 21,
 			"name": "Chuan Yu",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/yuchuan.jpg",
 			"email": "928996271@qq.com",
 			"description": "2023届硕士毕业生",
@@ -407,6 +484,8 @@
 			"id": 22,
 			"name": "Xingtao Bai",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/baixingtao.jpg",
 			"email": "",
 			"description": "",
@@ -416,6 +495,8 @@
 			"id": 25,
 			"name": "Yunruo Zhang",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/zhangyunruo.jpg",
 			"email": "",
 			"description": "",
@@ -425,6 +506,8 @@
 			"id": 27,
 			"name": "Yifei Li",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/liyifei.jpg",
 			"email": "",
 			"description": "",
@@ -434,16 +517,20 @@
 			"id": 28,
 			"name": "Yilin Li",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/liyilin.png",
 			"email": "202217060@mail.sdu.edu.cn",
-            "url": "https://mu-sec.github.io/",
+			"url": "https://mu-sec.github.io/",
 			"description": "",
-			"group": 1
+			"group": 2
 		},
 		{
 			"id": 39,
 			"name": "Zuoyuan Peng",
 			"category": "Alumni",
+			"enrollmentYear": null,
+			"graduationYear": 2025,
 			"image": "/member/pengzuoyuan.jpg",
 			"email": "",
 			"description": "",
@@ -453,6 +540,8 @@
 			"id": 49,
 			"name": "Shuai Wang",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/wangshuai.jpg",
 			"email": "",
 			"description": "",
@@ -462,67 +551,78 @@
 			"id": 50,
 			"name": "Qianqian Tang",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/tangqianqian.jpg",
 			"email": "",
 			"description": "",
 			"group": 0
 		},
-
-
-
 		{
 			"id": 51,
 			"name": "Haoyang Pan",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/panhaoyang.jpg",
 			"email": "202517242@mail.sdu.edu.cn",
 			"description": "无",
-			"group": 4
+			"group": 3
 		},
 		{
 			"id": 43,
 			"name": "Gaoshuo He",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/hegaoshuo.jpg",
 			"email": "gaoshuohe1024@163.com",
 			"description": "山东大学网络空间安全学院在读硕士生，研究方向为模糊测试与协议安全",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 44,
 			"name": "Jianing Wang",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/wangjianing.jpg",
 			"email": "jianingwang@mail.sdu.edu.cn",
 			"description": "Hi~~~",
-			"group": 1
+			"group": 2
 		},
 		{
 			"id": 45,
 			"name": "Luying Xu",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/xuluying.jpg",
 			"email": "389097961@qq.com",
 			"description": "real",
-			"group": 2
+			"group": 1
 		},
 		{
 			"id": 46,
 			"name": "Xintong Li",
 			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/lixintong.jpg",
 			"email": "xintongli33550336@outlook.com",
 			"description": "无",
-			"group": 3
+			"group": 1
 		},
 		{
 			"id": 47,
 			"name": "Na Li",
 			"category": "PhD Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2030,
 			"image": "/member/lina.jpg",
 			"email": "lina_daisy@mail.sdu.edu.cn",
 			"description": "流水不争先，争的是滔滔不绝。",
-			"group": 4
+			"group": 3
 		}
 	]
 }

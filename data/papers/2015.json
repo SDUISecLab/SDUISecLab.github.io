@@ -1,0 +1,14 @@
+[
+  {
+    "title": "All Your Sessions are Belong to us: Investigating Authenticator Leakage through Backup Channels on Android",
+    "authors": "Guangdong Bai, Jun Sun, Jianliang Wu, Quanqi Ye, Li Li, Jin Song Dong, Shanqing Guo",
+    "conference": "ICECCS 2015",
+    "group": 1
+  },
+  {
+    "title": "Automatically Detecting SSL Error-Handling Vulnerabilities in Hybrid Mobile Web Apps",
+    "authors": "Chaoshun Zuo, Jianliang Wu and Shanqing Guo*",
+    "conference": "ASIACCS 2015",
+    "group": 1
+  }
+]
