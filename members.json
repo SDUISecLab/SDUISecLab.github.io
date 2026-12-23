@@ -118,7 +118,7 @@
 			"id": 55,
 			"name": "Qingdian Meng",
 			"category": "Master Student",
-			"image": "/member/mengqingdain.jpg",
+			"image": "/member/mengqingdian.jpg",
 			"email": "202637507@mail.sdu.edu.cn",
 			"description": "Research areas: AI Security",
 			"group": 4
@@ -191,15 +191,6 @@
 			"name": "Cheng Liu",
 			"category": "Alumni",
 			"image": "/member/liucheng.jpg",
-			"email": "",
-			"description": "",
-			"group": 3
-		},
-		{
-			"id": 24,
-			"name": "Jianing Wang",
-			"category": "Alumni",
-			"image": "/member/wangjianing.png",
 			"email": "",
 			"description": "",
 			"group": 3
@@ -447,7 +438,7 @@
 			"email": "202217060@mail.sdu.edu.cn",
             "url": "https://mu-sec.github.io/",
 			"description": "",
-			"group": 0
+			"group": 1
 		},
 		{
 			"id": 39,
@@ -504,7 +495,7 @@
 			"image": "/member/wangjianing.jpg",
 			"email": "jianingwang@mail.sdu.edu.cn",
 			"description": "Hi~~~",
-			"group": 4
+			"group": 1
 		},
 		{
 			"id": 45,
