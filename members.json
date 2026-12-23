@@ -115,6 +115,24 @@
 			"group": 4
 		},
 		{
+			"id": 55,
+			"name": "Qingdian Meng",
+			"category": "Master Student",
+			"image": "/member/mengqingdain.jpg",
+			"email": "202637507@mail.sdu.edu.cn",
+			"description": "Research areas: AI Security",
+			"group": 4
+		},
+		{
+			"id": 56,
+			"name": "Kangzheng Lou",
+			"category": "Master Student",
+			"image": "/member/loukangzheng.jpg",
+			"email": "202637505@mail.sdu.edu.cn",
+			"description": "Research areas: AI Security",
+			"group": 4
+		},
+		{
 			"id": 17,
 			"name": "Xiaofeng Liu",
 			"category": "Postdoctoral Researcher",
@@ -126,7 +144,7 @@
 		{
 			"id": 31,
 			"name": "Yu Wang",
-			"category": "Master Student",
+			"category": "Alumni",
 			"image": "/member/wangyu.jpg",
 			"email": "202337045@mail.sdu.edu.cn",
 			"description": "23级硕士，方向是形式化协议分析，擅长编程，对发现协议安全问题有浓厚的兴趣",
@@ -135,7 +153,7 @@
 		{
 			"id": 34,
 			"name": "Qiuyu Zhong",
-			"category": "Master Student",
+			"category": "Alumni",
 			"image": "/member/zhongqiuyu.jpg",
 			"email": "1370929796@qq.com",
 			"description": "研二在读",
@@ -144,7 +162,7 @@
 		{
 			"id": 40,
 			"name": "Honglin Wu",
-			"category": "Master Student",
+			"category": "Alumni",
 			"image": "/member/wuhonglin.jpg",
 			"email": "",
 			"description": "",
@@ -187,9 +205,18 @@
 			"group": 3
 		},
 		{
+			"id": 59,
+			"name": "Gongguan Liu",
+			"category": "Master Student",
+			"image": "/member/liugongguan.jpg",
+			"email": "1817268838@qq.com",
+			"description": "",
+			"group": 3
+		},
+		{
 			"id": 19,
 			"name": "Xiangpu Song",
-			"category": "PhD Student",
+			"category": "Alumni",
 			"image": "/member/songxiangpu.jpg",
 			"email": "songxiangpu@mail.sdu.edu.cn",
 			"description": "areas of interest: protocol fuzzing",
@@ -225,7 +252,7 @@
 		{
 			"id": 33,
 			"name": "Jingge Sun",
-			"category": "Master Student",
+			"category": "Alumni",
 			"image": "/member/sungjingge.jpg",
 			"email": "202316993@mail.sdu.edu.cn",
 			"description": "主要研究方向:API模糊测试",
@@ -247,6 +274,15 @@
 			"image": "/member/xinxinrui.jpg",
 			"email": "konjac_xz_2020@outlook.com",
 			"description": "Currently engaged in research on IoT devices and fuzz testing.",
+			"group": 2
+		},
+		{
+			"id": 58,
+			"name": "Wenhao Zhou",
+			"category": "Master Student",
+			"image": "/member/zhouwenhao.jpg",
+			"email": "3363998671@qq.com",
+			"description": "Research areas: Protocol Security",
 			"group": 2
 		},
 		{
@@ -286,9 +322,27 @@
 			"group": 1
 		},
 		{
+			"id": 60,
+			"name": "Baokai Hou",
+			"category": "PhD Student",
+			"image": "/member/houbaokai.jpg",
+			"email": "202621172@mail.sdu.edu.cn",
+			"description": "",
+			"group": 1
+		},
+		{
+			"id": 57,
+			"name": "Zhiyuan Dong",
+			"category": "Master Student",
+			"image": "/member/dongzhiyuan.jpg",
+			"email": "1976506225@qq.com",
+			"description": "董志远,男,中共党员,网安专业,导师郭山清老师",
+			"group": 1
+		},
+		{
 			"id": 11,
 			"name": "Libo Chen",
-			"category": "PhD Student",
+			"category": "Alumnit",
 			"image": "/member/chenlibo.jpg",
 			"email": "",
 			"description": "",
