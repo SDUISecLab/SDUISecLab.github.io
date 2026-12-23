@@ -11,12 +11,10 @@
 					<div style="margin-top: 2rem;">
 						<div class="flex justify-between mb-6">
 							<h2 class="md:text-4xl md:mb-2" style="color: #333;font-weight: 600;">{{groupInfo?.title}}</h2>
-							<!-- <p class="text-xs md:text-lg text-slate-400">{{ truncatedDesc }}</p> -->
 						</div>
 						<article class="leading-9 flex justify-between items-center  info">
 							<p class="md:w-4/5 md:mr-10" style="margin-bottom: 15px;">{{groupInfo?.desc}}</p>
 							<img class="md:w-1/5" :src="groupInfo?.image" alt="">
-							<!-- <p style="margin-bottom: 15px;" v-for="content in contentList">{{content}}</p> -->
 						</article>
 					</div>
 					<div class="mt-10" v-if="papersList.length > 0">
@@ -53,50 +51,40 @@
 </template>
 
 <script setup>
-	import { computed, ref, onMounted } from 'vue';
-	const truncatedDesc = computed(() => {
-	return groupInfo.value.desc?.length > 20 
-		? groupInfo.value.desc.substring(0, 20) + '...' 
-		: groupInfo.value.desc;
-	});
-	const route = useRoute()
+	import { getMemberData, getAllPapers } from '~/utils/labData'
+
+	const groupId = Number(useRoute().params.id)
 	const groupInfo = ref({})
-	const contentList = ref([])
 	const membersList = ref([])
 	const papersList = ref([])
+
 	onMounted(async () => {
 		try {
 			const response = await fetch('/groups.json')
-			const data = await response.json()
-			for (let i = 0; i < data.length; i++) {
-				if (data[i].id == route.params.id) {
-					groupInfo.value = data[i]
-					contentList.value = data[i].content
-				}
-			}
-			const papers = await fetch('/papers.json')
-			const papersData = await papers.json()
-			for (let i = 0; i < papersData.length; i++) {
-				for (let j = 0; j < papersData[i].children.length; j++) {
-					if (papersData[i].children[j].group == route.params.id) {
-						papersData[i].children[j].year = papersData[i].year
-						papersList.value.push(papersData[i].children[j])
-					}
-				}
-			}
-			const members = await fetch('/members.json')
-			const membersData = await members.json()
-			const tempList = membersData.member
-			for (let i = 0; i < tempList.length; i++) {
-				if (tempList[i].group == route.params.id || tempList[i].group == -1) {
-					membersList.value.push(tempList[i])
-				}
-			}
+			const groups = await response.json()
+			groupInfo.value = groups.find(group => Number(group.id) === groupId)
 		} catch (error) {
-			console.error('获取分组列表失败:', error)
-			contentList.value = []
-			membersList.value = []
-			papersList.value = []
+			console.error('获取分组信息失败:', error)
+		}
+	})
+
+	onMounted(async () => {
+		try {
+			const { members } = await getMemberData()
+			membersList.value = members.filter(item => Number(item.group) === -1 || Number(item.group) === groupId)
+		} catch (error) {
+			console.error('获取成员列表失败:', error)
+		}
+	})
+
+	onMounted(async () => {
+		try {
+			const papers = await getAllPapers()
+			papersList.value = papers.flatMap(({ children }) =>
+				children.filter(item => Number(item.group) === groupId)
+			)
+		} catch (error) {
+			console.error('获取论文列表失败:', error)
 		}
 	})
 </script>

@@ -4,19 +4,18 @@
 			<div class="md:flex">
 				<div class="md:w-1/5 mb-8">
 					<ul class="category-ul">
-						<li class="mb-2 mr-3 hover:underline cursor-pointer" :class="{'active':categoryIndex==index}" v-for="(item,index) in categories" @click="categoryClick(index)" :key="index">
+						<li class="mb-2 mr-3 hover:underline cursor-pointer" :class="{'active':categoryIndex===index}" v-for="(item,index) in categories" @click="categoryIndex = index" :key="item.id">
 							{{item.name}}
 						</li>
 					</ul>
 				</div>
 				<div class="md:w-4/5 md:ml-14">
 					<h2 class="md:text-3xl md:mb-2" style="color: #333; font-style: italic; font-weight: 600;">{{categoryName}}</h2>
-					<!-- <h2 class="md:text-4xl md:mb-2" style="color: #333;font-weight: 600;">{{categories[categoryIndex].name}}</h2> -->
 					<div class="grid grid-cols-2 md:grid-cols-2 gap-10 mt-10">
 						<component
 							:is="item.url ? 'a' : 'div'"
-							v-for="(item,index) in productList"
-							:key="index"
+							v-for="item in productList"
+							:key="item.id"
 							class="flex items-center member-item"
 							:class="{'member-item-link': item.url}"
 							:href="item.url || undefined"
@@ -39,41 +38,19 @@
 </template>
 
 <script setup>
+	import { getMemberData } from '~/utils/labData'
+
 	const categoryIndex = ref(0)
 	const categories = ref([])
-	const categoryName = ref('')
-	const memberList = ref([])
-	const productList = ref([])
+	const members = ref([])
+	const categoryName = computed(() => categories.value[categoryIndex.value]?.name)
+	const productList = computed(() => members.value.filter(item => item.category === categoryName.value))
 
-	const filterMembers = (index) => {
-		const currentCategory = categories.value[index]
-		if (!currentCategory) {
-			categoryName.value = ''
-			productList.value = []
-			return
-		}
-
-		categoryName.value = currentCategory.name
-		productList.value = memberList.value.filter((member) => {
-			if (member.typeId !== undefined && member.typeId !== null) {
-				return Number(member.typeId) === Number(currentCategory.id ?? index)
-			}
-			return member.category === currentCategory.name
-		})
-	}
-
-	onMounted(async()=>{
-		const response = await fetch('/members.json')
-		const data = await response.json()
-		categories.value = data.category
-		memberList.value = data.member
-		filterMembers(categoryIndex.value)
+	onMounted(async () => {
+		const data = await getMemberData()
+		categories.value = data.categories
+		members.value = data.members
 	})
-
-	const categoryClick = (index)=>{
-		categoryIndex.value = index
-		filterMembers(index)
-	}
 </script>
 
 <style lang="scss" scoped>

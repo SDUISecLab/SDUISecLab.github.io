@@ -66,28 +66,15 @@
 </template>
 
 <script setup>
+	import { getRecentPapers } from '~/utils/labData'
+
 	const title = ref('ISecLab')
 	const bannerList = ref([])
 	const maxLength = ref(8)	
 	const newsList = ref([])
 	onMounted(async () => {
 		try {
-			const response = await fetch('/papers.json')
-			const data = await response.json()
-			let count =  0
-			let tempList = []
-			for (let i = 0; i < data.length; i++) {
-				let year = data[i].year
-				for (let j = 0; count < maxLength.value && j < data[i].children.length; j++) {
-					data[i].children[j].date = year
-					tempList.push(data[i].children[j])
-					count++
-					if (count >= maxLength.value) break
-				}
-				if (count >= maxLength.value) break
-			}
-			console.log(tempList)
-			newsList.value = tempList
+			newsList.value = await getRecentPapers(maxLength.value)
 		} catch (error) {
 			console.error('获取新闻列表失败:', error)
 			newsList.value = []

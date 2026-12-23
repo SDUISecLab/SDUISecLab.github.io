@@ -30,19 +30,14 @@
 </template>
 
 <script setup>
-import { computed, ref, onMounted } from 'vue';
+import { getMemberData } from '~/utils/labData'
+
 const route = useRoute()
 const memberInfo = ref({})
 onMounted(async () => {
 	try {
-		const members = await fetch('/members.json')
-		const membersData = await members.json()
-		const memberList = membersData.member
-		for (let i = 0; i < memberList.length; i++) {
-			if (memberList[i].id == route.params.id) {
-				memberInfo.value = memberList[i]
-			}
-		}
+		const { members } = await getMemberData()
+		memberInfo.value = members.find(item => item.id == route.params.id)
 	} catch (error) {
 		console.error('获取成员列表失败:', error)
 	}

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Data Flow Analysis on Android Platform with Fragment Lifecycle Modeling",
+    "authors": "Yongfeng Li, Shanqing Guo and Bing Mao",
+    "conference": "SecureComm 2016"
+  },
+  {
+    "title": "Analysis of Exposed Methods to JavaScript in Hybrid Apps",
+    "authors": "Yang Liu, Xingmin Cui, Changyuan Wang, Shanqing Guo* and Xinshun Xu",
+    "conference": "TrustCom 2016"
+  },
+  {
+    "title": "Toward Discovering and Exploiting Private Server-side Web APIs",
+    "authors": "Chen Jia, Cui Xingmin, Zhao Ziming, Liang Jie, Guo Shanqing*",
+    "conference": "ICWS 2016"
+  },
+  {
+    "title": "SpatialGraphx: A Distributed Graph Computing Framework for Spatial and Temporal Data at Scale",
+    "authors": "Changyuan Wang, Zongfei Lu, Yang Liu, Shanqing Guo*, Xinshun Xu, Shijun Liu, Lizhen Cui",
+    "conference": "COMPSAC 2016"
+  },
+  {
+    "title": "Supervised Robust Discrete Multimodal Hashing for Cross-Media Retrieval",
+    "authors": "Ting-Kun Yan, Xin-Shun Xu*, Shanqing Guo*, Zi Huang, Xiaolin Wang",
+    "conference": "CIKM 2016"
+  }
+]

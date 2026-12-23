@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Android Custom Permissions Demystified: From Privilege Escalation to Design Shortcomings",
+    "authors": "Rui Li, Wenrui Diao,Zhou Li,Jianqi Du,Shanqing Guo",
+    "conference": "IEEE S&P 2021",
+    "group": 2
+  },
+  {
+    "title": "Android Custom Permissions Demystified: A Comprehensive Security Evaluation",
+    "authors": "Rui Li, Wenrui Diao, Zhou Li, Shishuai Yang, Shuang Li, and Shanqing Guo",
+    "conference": "TSE 2021",
+    "group": 2
+  },
+  {
+    "title": "Differentially Private Publication of Multi-Party Sequential Data",
+    "authors": "Peng Tang, Rui Chen, Sen Su, Shanqing Guo, Lei Ju, Gaoyuan Liu",
+    "conference": "ICDE 2021"
+  },
+  {
+    "title": "Towards Certifying the Asymmetric Robustness for Neural Networks: Quantification, Applications",
+    "authors": "Changjiang Li, Shouling Ji, Haiqin Weng, Bo Li, Jie Shi, Raheem Beyah, Shanqing Guo, Zonghui Wang, and Ting Wang",
+    "conference": "TDSC 2021",
+    "group": 3
+  }
+]

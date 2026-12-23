@@ -34,11 +34,11 @@
 </template>
 
 <script setup>
+	import { getAllPapers } from '~/utils/labData'
+
 	const data = ref([])
 	onMounted(async () => {
-		const response = await fetch('/papers.json')
-		const papersData = await response.json()
-		data.value = papersData
+		data.value = await getAllPapers()
 	})
 </script>
 
