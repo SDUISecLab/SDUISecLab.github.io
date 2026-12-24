@@ -57,6 +57,17 @@ body{
   background: #fff;
 }
 
+.group-overview {
+	color: #555;
+	line-height: 1.75;
+	text-align: justify;
+
+	@media (max-width: 767px) {
+		hyphens: auto;
+		hyphenate-limit-chars: 8 3 3;
+	}
+}
+
 .new-title{
 	font-weight: bold;
 	font-size: 1.5rem;

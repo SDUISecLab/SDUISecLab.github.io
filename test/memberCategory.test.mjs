@@ -2,9 +2,9 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { memberCategory, prepareMembers } from '../utils/memberCategory.mjs'
 
-test('students move to Alumni on July 1 of their graduation year', () => {
+test('students without a saved category move to Alumni on July 1 of their graduation year', () => {
 	for (const [graduationYear, category] of [[2029, 'Master Student'], [2030, 'PhD Student']]) {
-		const student = { category, enrollmentYear: 2026, graduationYear }
+		const student = { enrollmentYear: 2026, graduationYear }
 		assert.equal(memberCategory(student, new Date(graduationYear - 1, 11, 31)), category)
 		assert.equal(memberCategory(student, new Date(graduationYear, 5, 30, 23, 59, 59)), category)
 		assert.equal(memberCategory(student, new Date(graduationYear, 6, 1)), 'Alumni')

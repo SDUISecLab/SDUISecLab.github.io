@@ -12,7 +12,7 @@
 					<div class="bg-gray-100/60 backdrop-blur-sm p-2 rounded-lg" style="max-width: 800px;">
 						<h1 class="text-2xl md:text-4xl font-bold mb-4 text-gray-900">SDU·ISecLab</h1>
 						<p class="text-gray-800 leading-relaxed mb-4">
-							Our mission is to solve real world security problems with cutting-edge research in network and computer security,include: (1) software security (e.g., binary code analysis and vulnerability discovery such as fuzzing)； (2) security and measurement for the internet and other large-scale distributed systems and (3) security in emerging computing platforms (e.g., mobile, IoT, AI, and cloud).
+							We use large language models to uncover flaws in network protocols and help fix software vulnerabilities. We also study how to defend AI systems against attacks, prevent data leaks, and reduce unsafe behavior.
 						</p>
 					</div>
 				</div>
@@ -33,7 +33,7 @@
 							<li class="md:mb-6" v-for="(newsItem,index) in newsList.slice(0,maxLength)" :key="index">
 								<Nuxt-link to="/" style="line-height: 2;">
 									<span class="num" style="">{{index+1}}</span>
-									<span><span class="font-bold mr-2 ml-2">{{newsItem.title}}</span>, Accepted by {{newsItem.conference}}</span>
+									<span><span class="font-bold mr-2 ml-2">{{newsItem.title}}</span>, {{newsItem.conference}}</span>
 									<span class="hidden md:block" style="color: #999;float: right; font-size: 1rem;">{{newsItem.date}}</span>
 								</Nuxt-link>
 							</li>

@@ -11,7 +11,7 @@
 <script setup>
 	const navIndex = ref(0)
 	const navList = ref([
-		{name:'home',link:'/'},
+		{name:'Home',link:'/'},
 		{name:'产品中心',link:'/',children:[
 			{name:'产品1号',link:'/'},
 			{name:'产品2号',link:'/'},

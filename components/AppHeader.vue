@@ -12,7 +12,7 @@
 <script setup>
 	const navIndex = ref(0)
 	const navList = ref([
-		{name:'home',link:'/'},
+		{name:'Home',link:'/'},
 		{name:'Publications',link:'/papers'},
 		{name:'Members',link:'/members'},
 		// {name:'解决方案',link:'#',children:[
