@@ -44,7 +44,6 @@
 		{
 			"id": 3,
 			"name": "Ge Han",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/hange.jpg",
@@ -55,7 +54,6 @@
 		{
 			"id": 4,
 			"name": "Xiangtao Meng",
-			"category": "PhD Student",
 			"enrollmentYear": 2023,
 			"graduationYear": 2027,
 			"image": "/member/mengxiangtao.jpg",
@@ -67,7 +65,6 @@
 		{
 			"id": 5,
 			"name": "Yingkai Dong",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/dongyingkai.jpg",
@@ -78,7 +75,6 @@
 		{
 			"id": 7,
 			"name": "Chuanchao Zang",
-			"category": "PhD Student",
 			"enrollmentYear": 2024,
 			"graduationYear": 2029,
 			"image": "/member/zangchuanchao.jpg",
@@ -89,7 +85,6 @@
 		{
 			"id": 8,
 			"name": "Xinyu Gao",
-			"category": "PhD Student",
 			"enrollmentYear": 2024,
 			"graduationYear": 2029,
 			"image": "/member/gaoxinyu.jpg",
@@ -100,7 +95,6 @@
 		{
 			"id": 9,
 			"name": "Wenyu Chen",
-			"category": "PhD Student",
 			"enrollmentYear": 2024,
 			"graduationYear": 2029,
 			"image": "/member/chenwenyu.jpg",
@@ -111,7 +105,6 @@
 		{
 			"id": 10,
 			"name": "Tengxiao Yang",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/yangtengxiao.jpg",
@@ -122,7 +115,6 @@
 		{
 			"id": 15,
 			"name": "Kuiliang Lin",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/linkuiliang.jpg",
@@ -133,7 +125,6 @@
 		{
 			"id": 55,
 			"name": "Qingdian Meng",
-			"category": "Master Student",
 			"enrollmentYear": 2026,
 			"graduationYear": 2029,
 			"image": "/member/mengqingdian.jpg",
@@ -144,7 +135,6 @@
 		{
 			"id": 56,
 			"name": "Kangzheng Lou",
-			"category": "Master Student",
 			"enrollmentYear": 2026,
 			"graduationYear": 2029,
 			"image": "/member/loukangzheng.jpg",
@@ -155,7 +145,6 @@
 		{
 			"id": 61,
 			"name": "Dalai Zeyu",
-			"category": "Master Student",
 			"enrollmentYear": 2026,
 			"graduationYear": 2029,
 			"image": "/member/dalaizeyu.jpg",
@@ -166,7 +155,6 @@
 		{
 			"id": 62,
 			"name": "Shengyu Li",
-			"category": "Master Student",
 			"enrollmentYear": 2025,
 			"graduationYear": 2028,
 			"image": "/member/lishengyu.jpg",
@@ -186,7 +174,6 @@
 		{
 			"id": 31,
 			"name": "Yu Wang",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/wangyu.jpg",
@@ -197,7 +184,6 @@
 		{
 			"id": 34,
 			"name": "Qiuyu Zhong",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/zhongqiuyu.jpg",
@@ -208,7 +194,6 @@
 		{
 			"id": 40,
 			"name": "Honglin Wu",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/wuhonglin.jpg",
@@ -219,7 +204,6 @@
 		{
 			"id": 41,
 			"name": "Jiayi Liao",
-			"category": "Master Student",
 			"enrollmentYear": 2024,
 			"graduationYear": 2027,
 			"image": "/member/liaojiayi.jpg",
@@ -230,7 +214,6 @@
 		{
 			"id": 48,
 			"name": "Hao Li",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/lihao.jpg",
@@ -241,7 +224,6 @@
 		{
 			"id": 23,
 			"name": "Cheng Liu",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/liucheng.jpg",
@@ -252,7 +234,6 @@
 		{
 			"id": 59,
 			"name": "Gongguan Liu",
-			"category": "Master Student",
 			"enrollmentYear": 2026,
 			"graduationYear": 2029,
 			"image": "/member/liugongguan.jpg",
@@ -263,7 +244,6 @@
 		{
 			"id": 19,
 			"name": "Xiangpu Song",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/songxiangpu.jpg",
@@ -274,7 +254,6 @@
 		{
 			"id": 26,
 			"name": "Chengtian Hu",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/huchengtian.jpg",
@@ -285,7 +264,6 @@
 		{
 			"id": 29,
 			"name": "Hao Pan",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/panhao.jpg",
@@ -296,7 +274,6 @@
 		{
 			"id": 30,
 			"name": "Fengyan Lv",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/lvfengyan.jpg",
@@ -307,7 +284,6 @@
 		{
 			"id": 33,
 			"name": "Jingge Sun",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/sungjingge.jpg",
@@ -318,7 +294,6 @@
 		{
 			"id": 35,
 			"name": "Xingyu Bai",
-			"category": "Master Student",
 			"enrollmentYear": 2024,
 			"graduationYear": 2027,
 			"image": "/member/baixingyu.jpg",
@@ -329,7 +304,6 @@
 		{
 			"id": 37,
 			"name": "Rui Xin",
-			"category": "PhD Student",
 			"enrollmentYear": 2024,
 			"graduationYear": 2029,
 			"image": "/member/xinxinrui.jpg",
@@ -340,7 +314,6 @@
 		{
 			"id": 58,
 			"name": "Wenhao Zhou",
-			"category": "Master Student",
 			"enrollmentYear": 2026,
 			"graduationYear": 2029,
 			"image": "/member/zhouwenhao.jpg",
@@ -351,7 +324,8 @@
 		{
 			"id": 63,
 			"name": "Zixuan Wei",
-			"category": "Master Student",
+			"enrollmentYear": 2026,
+			"graduationYear": 2029,
 			"image": "/member/weizixuan.jpg",
 			"email": "202635841@mail.sdu.edu.cn",
 			"description": "",
@@ -360,7 +334,8 @@
 		{
 			"id": 64,
 			"name": "Longjia Pei",
-			"category": "Master Student",
+			"enrollmentYear": 2025,
+			"graduationYear": 2028,
 			"image": "/member/peilongjia.jpg",
 			"email": "peilj@mail.sdu.edu.cnn",
 			"description": "",
@@ -369,7 +344,6 @@
 		{
 			"id": 32,
 			"name": "Guangshuo Li",
-			"category": "PhD Student",
 			"enrollmentYear": 2023,
 			"graduationYear": 2028,
 			"image": "/member/liguangshuo.jpg",
@@ -380,7 +354,6 @@
 		{
 			"id": 42,
 			"name": "Zijian Cao",
-			"category": "Master Student",
 			"enrollmentYear": 2023,
 			"graduationYear": 2028,
 			"image": "/member/caozijian.png",
@@ -391,7 +364,6 @@
 		{
 			"id": 36,
 			"name": "Yu Fu",
-			"category": "Master Student",
 			"enrollmentYear": 2024,
 			"graduationYear": 2027,
 			"image": "/member/fuyu.jpg",
@@ -402,7 +374,6 @@
 		{
 			"id": 38,
 			"name": "Chenyi Wang",
-			"category": "Master Student",
 			"enrollmentYear": 2024,
 			"graduationYear": 2027,
 			"image": "/member/wangchenyi.jpg",
@@ -413,7 +384,6 @@
 		{
 			"id": 60,
 			"name": "Baokai Hou",
-			"category": "PhD Student",
 			"enrollmentYear": 2026,
 			"graduationYear": 2031,
 			"image": "/member/houbaokai.jpg",
@@ -424,7 +394,6 @@
 		{
 			"id": 57,
 			"name": "Zhiyuan Dong",
-			"category": "Master Student",
 			"enrollmentYear": 2026,
 			"graduationYear": 2029,
 			"image": "/member/dongzhiyuan.jpg",
@@ -435,7 +404,6 @@
 		{
 			"id": 11,
 			"name": "Libo Chen",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/chenlibo.jpg",
@@ -446,7 +414,6 @@
 		{
 			"id": 12,
 			"name": "Pengcheng Ren",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/renpengcheng.jpg",
@@ -457,7 +424,6 @@
 		{
 			"id": 13,
 			"name": "Qinsheng Hou",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/houqinsheng.jpg",
@@ -468,7 +434,6 @@
 		{
 			"id": 14,
 			"name": "Song Lian",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/liansong.jpg",
@@ -479,7 +444,6 @@
 		{
 			"id": 16,
 			"name": "Gaoyuan Liu",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/liugaoyuan.jpg",
@@ -490,7 +454,6 @@
 		{
 			"id": 18,
 			"name": "Yichen Liu",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/liuyichen.jpeg",
@@ -501,7 +464,6 @@
 		{
 			"id": 20,
 			"name": "Mingshuo Yang",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/yangmingshuo.jpg",
@@ -512,7 +474,6 @@
 		{
 			"id": 21,
 			"name": "Chuan Yu",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/yuchuan.jpg",
@@ -523,7 +484,6 @@
 		{
 			"id": 22,
 			"name": "Xingtao Bai",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/baixingtao.jpg",
@@ -534,7 +494,6 @@
 		{
 			"id": 25,
 			"name": "Yunruo Zhang",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/zhangyunruo.jpg",
@@ -545,7 +504,6 @@
 		{
 			"id": 27,
 			"name": "Yifei Li",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/liyifei.jpg",
@@ -556,7 +514,6 @@
 		{
 			"id": 28,
 			"name": "Yilin Li",
-			"category": "PhD Student",
 			"enrollmentYear": 2022,
 			"graduationYear": 2027,
 			"image": "/member/liyilin.png",
@@ -568,7 +525,6 @@
 		{
 			"id": 39,
 			"name": "Zuoyuan Peng",
-			"category": "Alumni",
 			"enrollmentYear": null,
 			"graduationYear": 2025,
 			"image": "/member/pengzuoyuan.jpg",
@@ -579,7 +535,6 @@
 		{
 			"id": 49,
 			"name": "Shuai Wang",
-			"category": "PhD Student",
 			"enrollmentYear": 2023,
 			"graduationYear": 2028,
 			"image": "/member/wangshuai.jpg",
@@ -590,7 +545,6 @@
 		{
 			"id": 50,
 			"name": "Qianqian Tang",
-			"category": "PhD Student",
 			"enrollmentYear": 2023,
 			"graduationYear": 2028,
 			"image": "/member/tangqianqian.jpg",
@@ -601,7 +555,6 @@
 		{
 			"id": 51,
 			"name": "Haoyang Pan",
-			"category": "Master Student",
 			"enrollmentYear": 2025,
 			"graduationYear": 2028,
 			"image": "/member/panhaoyang.jpg",
@@ -612,7 +565,6 @@
 		{
 			"id": 43,
 			"name": "Gaoshuo He",
-			"category": "Master Student",
 			"enrollmentYear": 2025,
 			"graduationYear": 2028,
 			"image": "/member/hegaoshuo.jpg",
@@ -623,7 +575,6 @@
 		{
 			"id": 44,
 			"name": "Jianing Wang",
-			"category": "PhD Student",
 			"enrollmentYear": 2025,
 			"graduationYear": 2029,
 			"image": "/member/wangjianing.jpg",
@@ -634,7 +585,6 @@
 		{
 			"id": 45,
 			"name": "Luying Xu",
-			"category": "Master Student",
 			"enrollmentYear": 2025,
 			"graduationYear": 2028,
 			"image": "/member/xuluying.jpg",
@@ -645,7 +595,6 @@
 		{
 			"id": 46,
 			"name": "Xintong Li",
-			"category": "Master Student",
 			"enrollmentYear": 2025,
 			"graduationYear": 2028,
 			"image": "/member/lixintong.jpg",
@@ -656,7 +605,6 @@
 		{
 			"id": 47,
 			"name": "Na Li",
-			"category": "PhD Student",
 			"enrollmentYear": 2025,
 			"graduationYear": 2029,
 			"image": "/member/lina.jpg",

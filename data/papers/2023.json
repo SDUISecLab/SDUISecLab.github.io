@@ -7,14 +7,12 @@
   {
     "title": "DeepDiffer: Find Deep Learning Compiler Bugs via Priority-guided Differential Fuzzing",
     "authors": "Kuiliang Lin, Xiangpu Song, Yingpei Zeng, and Shanqing Guo",
-    "conference": "QRS 2023",
-    "group": 3
+    "conference": "QRS 2023"
   },
   {
     "title": "Demystifying Decentralized Matrix Communication Network: Ecosystem and Security",
     "authors": "Hao Li, Yanbo Wu, Ronghong Huang, Xianghang Mi, Chengyu Hu, and Shanqing Guo",
-    "conference": "ICPADS 2023",
-    "group": 1
+    "conference": "ICPADS 2023"
   },
   {
     "title": "Can We Trust the Phone Vendors? Comprehensive Security Measurements on the Android Firmware Ecosystem",
@@ -29,8 +27,7 @@
   {
     "title": "ATTAA: Active Text Traffic Analysis Attacks on Secure Messaging Applications",
     "authors": "Fengyan Lv, Cheng Liu, Xiaofeng Liu, Chengyu Hu, Zhihao Chen, and Shanqing Guo",
-    "conference": "IEEE ICC 2023",
-    "group": 1
+    "conference": "IEEE ICC 2023"
   },
   {
     "title": "An Empirical Study of Storj DCS: Ecosystem, Performance, and Security",

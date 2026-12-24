@@ -2,14 +2,12 @@
   {
     "title": "FISFuzzer: A Grey-Box Protocol Fuzzer Based on Field Inference and Scheduling",
     "authors": "Hao Pan, Xiangpu Song, Honglin Wu, Kai Wang, Xing Yang, and Shanqing Guo",
-    "conference": "SecureComm 2024",
-    "group": 1
+    "conference": "SecureComm 2024"
   },
   {
     "title": "CrypTody: Cryptographic Misuse Analysis of IoT Firmware via Data-flow Reasoning",
     "authors": "Jianing Wang, Shanqing Guo, Wenrui Diao, Yue Liu, Haixin Duan, Yichen Liu, Zhenkai Liang",
-    "conference": "RAID 2024",
-    "group": 1
+    "conference": "RAID 2024"
   },
   {
     "title": "Dissecting Open Edge Computing Platforms: Ecosystem, Usage, and Security Risks",
@@ -19,46 +17,39 @@
   {
     "title": "GaLileo: General Linear Relaxation Framework for Tightening Robustness Certification of Transformers",
     "authors": "Yunruo Zhang, Lujia Shen, Shaniqng Guo, Shouling Ji",
-    "conference": "AAAI 2024",
-    "group": 3
+    "conference": "AAAI 2024"
   },
   {
     "title": "PRJack: Pruning-Resistant Model Hijacking Attack against Deep Learning Models",
     "authors": "Ge Han, Zheng Li*, Shanqing Guo*",
-    "conference": "IJCNN 2024",
-    "group": 3
+    "conference": "IJCNN 2024"
   },
   {
     "title": "TLS-DeepDiffer: Message Tuples-Based Deep Differential Fuzzing for TLS Protocol Implementations",
     "authors": "Zhen Zhao, Xiangpu Song, Qiuyu Zhong, Yingpei Zeng, Chengyu Hu, Shanqing Guo",
-    "conference": "SANER 2024",
-    "group": 1
+    "conference": "SANER 2024"
   },
   {
     "title": "Detection and Attribution of Models Trained on Generated Data",
     "authors": "Ge Han, Ahmed Salem, Zheng Li, Shanqing Guo, Michael Backes, Yang Zhang",
-    "conference": "ICASSP 2024",
-    "group": 3
+    "conference": "ICASSP 2024"
   },
   {
     "title": "DEEPFAKER: A Unified Evaluation Platform for Facial Deepfake and Detection Models",
     "authors": "Li Wang, Xiangtao Meng, Dan Li, Xuhong Zhang, Shouling Ji, Shanqing Guo",
     "conference": "ACM Transactions on Privacy and Security (TOPS) 2024",
-    "arxiv": "https://dl.acm.org/doi/10.1145/3634914",
-    "group": 3
+    "arxiv": "https://dl.acm.org/doi/10.1145/3634914"
   },
   {
     "title": "AVA: Inconspicuous Attribute Variation-based Adversarial Attack bypassing DeepFake Detection",
     "authors": "Xiangtao Meng, Li Wang, Shanqing Guo, Lei Ju, and Qingchuan Zhao",
     "conference": "IEEE S&P 2024",
-    "code": "https://github.com/AnonymousUserA/AVA",
-    "group": 3
+    "code": "https://github.com/AnonymousUserA/AVA"
   },
   {
     "title": "SaTC: Shared-Keyword Aware Taint Checking for Detecting Bugs in Embedded Systems",
     "authors": "Libo Chen,Yanhao Wang,Jiaqi Linghu,Qinsheng Hou,Quanpu Cai,Shanqing Guo,Zhi Xue",
-    "conference": "TDSC 2024",
-    "group": 2
+    "conference": "TDSC 2024"
   },
   {
     "title": "DEMISTIFY: Identifying On-device Machine Learning Models Stealing and Reuse Vulnerabilities in Mobile Apps",

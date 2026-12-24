@@ -12,8 +12,7 @@
   {
     "title": "Large-scale Security Measurements on the Android Firmware Ecosystem",
     "authors": "Qinsheng Hou, Wenrui Diao, Yanhao Wang, Xiaofeng Liu, Song Liu, Lingyun Ying, Shanqing Guo, Yuanzhi Li, Meining Nie, and Haixin Duan",
-    "conference": "ICSE 2022",
-    "group": 2
+    "conference": "ICSE 2022"
   },
   {
     "title": "Demystifying Android Non-SDK APIs: Measurement and Understanding",
@@ -29,8 +28,7 @@
     "title": "Seeing is Living? Rethinking the Security of Facial Liveness Verification in the Deepfake Era",
     "authors": "Changjiang Li, Li Wang, Shouling Ji, Xuhong Zhang, Zhaohan Xi, Shanqing Guo, and Ting Wang",
     "conference": "USENIX Security 2022",
-    "arxiv": "https://www.usenix.org/system/files/sec22-li-changjiang.pdf",
-    "group": 3
+    "arxiv": "https://www.usenix.org/system/files/sec22-li-changjiang.pdf"
   },
   {
     "title": "Marginal Release under Multi-Party Personalized Differential Privacy",

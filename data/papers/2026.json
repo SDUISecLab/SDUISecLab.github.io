@@ -2,43 +2,36 @@
   {
     "title": "ShadowPay: Uncovering Transaction-Level Money Laundering in the Mobile Underground Economy",
     "authors": "Yilin Li, Chaoshun Zuo, Qinsheng Hou, Pengcheng Ren, Xiaofeng Liu, Shanqing Guo, Jianliang Wu, Haixin Duan, Qingchuan Zhao",
-    "conference": "IEEE Transactions on Information Forensics and Security (TIFS), 2026 (Accepted)",
-    "group": 1
+    "conference": "IEEE Transactions on Information Forensics and Security (TIFS), 2026 (Accepted)"
   },
   {
     "title": "\"Tap\" Without Tapping: A Tag Discovery Forgery Attack on Android NFC",
     "authors": "Yilin Li, Jianliang Wu, Chaoshun Zuo, Qingchuan Zhao, Xiaofeng Liu, Xiangpu Song, Chengyu Hu, Shanqing Guo",
-    "conference": "USENIX Security 2026",
-    "group": 1
+    "conference": "USENIX Security 2026"
   },
   {
     "title": "Beyond the Safety Tax: Mitigating Unsafe Text-to-Image Generation via External Safety Rectification",
     "authors": "Xiangtao Meng, Yingkai Dong, Ning Yu, Li Wang, Zheng Li, Shanqing Guo",
-    "conference": "ACL 2026 Findings",
-    "group": 3
+    "conference": "ACL 2026 Findings"
   },
   {
     "title": "VidLeaks: Membership Inference Attacks Against Text-to-Video Models",
     "authors": "Li Wang, Wenyu Chen, Ning Yu, Zheng Li, Shanqing Guo",
-    "conference": "USENIX Security 2026",
-    "group": 3
+    "conference": "USENIX Security 2026"
   },
   {
     "title": "ProtocolGuard: Detecting Protocol Non-compliance Bugs via LLM-guided Static Analysis and Dynamic Verification",
     "authors": "Xiangpu Song,Longjia Pei,Jianliang Wu,Gaoshuo He,Chaoshun Zuo,Xiaofeng Liu, Qingchuan Zhao, Shanqing Guo",
-    "conference": "NDSS 2026",
-    "group": 1
+    "conference": "NDSS 2026"
   },
   {
     "title": "Formal Analysis Framework for E2EE Protocols",
     "authors": "Yu Wang, Xiaofeng Li,Yu Hou, Chengyu Hu, Shanqing Guo",
-    "conference": "21st ACM ASIA Conference on Computer and Communications Security 2026",
-    "group": 1
+    "conference": "21st ACM ASIA Conference on Computer and Communications Security 2026"
   },
   {
     "title": "Enhancing Local Differential Privacy Accuracy by Exploiting Inherent Uncertainty",
     "authors": "Peng Tang，Xiya Shao，Rui Chen，Ning Wang，Shanqing Guo",
-    "conference": "SIGMOD 2026",
-    "group": 1
+    "conference": "SIGMOD 2026"
   }
 ]
