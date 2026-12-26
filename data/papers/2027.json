@@ -1,8 +1,13 @@
 [
   {
+    "title": "Priora: Dynamic-Prior-Guided Static Verification of Triggerability for Reused Vulnerable Code",
+    "authors": "Yu Yang, Siyuan Li, Baokai Hou, Chaopeng Dong, Luying Xu, Shanqing Guo",
+    "conference": "ICSE, 2027"
+  },
+  {
     "title": "Understanding and Exploiting Initialization-Stage Weaknesses in Feedback-Based Agent Planning",
     "authors": "Chuanchao Zang, Jianing Wang, Wenyu Chen, Xiangtao Meng, Li Wang, Xinyu Gao, Peng Zhan, Zheng Li, Shanqing Guo",
-    "conference": "USENIX Security, 2027 (Shepherd Accepted conditional on AE)"
+    "conference": "USENIX Security, 2027 (Accepted)"
   },
   {
     "title": "What You See Is What You Leak: Uncovering Pre-Entitlement Asset Exposure in WYSIWYG Platforms",
@@ -22,6 +27,6 @@
   {
     "title": "Not All Tokens Are Created Equal: Query-Efficient Jailbreak Fuzzing for LLMs",
     "authors": "Wenyu Chen, Xiangtao Meng, Chuanchao Zang, Li Wang, Xinyu Gao, Jianing Wang, Yingkai Dong, Peng Zhan, Zheng Li, Shanqing Guo",
-    "conference": "USENIX Security, 2027 (Shepherd Accepted conditional on AE)"
+    "conference": "USENIX Security, 2027 (Accepted)"
   }
 ]
